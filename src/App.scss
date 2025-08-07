@@ -1,0 +1,97 @@
+body,
+html {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: rgb(110, 208, 221);
+}
+
+.category,
+.quiz-page,
+.result {
+  width: 412px;
+  height: 800px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding: 1.5rem;
+  border-radius: 1rem;
+  background: #fffaf5;
+  box-shadow: 0 4px 12px -2px rgb(0 0 0 / 20%);
+  transition: all 0.3s ease;
+}
+
+.category:hover,
+.quiz-page:hover,
+.result:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 6px 20px -5px rgb(0 0 0 / 30%);
+}
+
+.category-wrap,
+.choices {
+  display: flex;
+  flex-direction: column; /* 세로 배열 */
+  gap: 10px; /* 버튼 사이 간격 */
+  align-items: center; /* 가운데 정렬 원하면 */
+}
+
+h1 {
+  font-size: 30px;
+  text-align: center;
+}
+
+.category-button {
+  font-size: 25px;
+  padding: 10px 160px;
+  border: none;
+  background-color: rgb(252, 239, 194);
+  border-radius: 20px;
+  color: black;
+  cursor: pointer;
+}
+
+.category-button:hover {
+  background-color: rgb(235, 64, 98);
+  color: #eee;
+  box-shadow: 0 6px 20px -5px rgb(0 0 0 / 30%);
+}
+
+h2 {
+  font-size: 30px;
+}
+
+p {
+  font-size: 25px;
+  text-align: center;
+}
+
+button {
+  font-size: 25px;
+  padding: 10px 50px;
+  border: none;
+  border-radius: 20px;
+  background-color: rgb(235, 64, 98);
+  color: #eee;
+  cursor: pointer;
+}
+
+button:hover{
+  background-color: rgb(170,0,0);
+  box-shadow: 0 6px 20px -5px rgb(0 0 0 / 30%);
+}
+
+.exit{
+  font-size: 40px;
+  font-weight: bold;
+}
+
+.score{
+  border: 3px solid rgb(104,32,38);
+  border-radius: 20px;
+  padding: 20px 20px;
+}
