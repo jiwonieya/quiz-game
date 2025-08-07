@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/quiz-game/static/css/main.d6b86430.css",
+    "main.js": "/quiz-game/static/js/main.f8e6bc22.js",
+    "index.html": "/quiz-game/index.html",
+    "main.d6b86430.css.map": "/quiz-game/static/css/main.d6b86430.css.map",
+    "main.f8e6bc22.js.map": "/quiz-game/static/js/main.f8e6bc22.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.d6b86430.css",
+    "static/js/main.f8e6bc22.js"
+  ]
+}
